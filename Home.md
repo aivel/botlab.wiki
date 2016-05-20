@@ -3,10 +3,10 @@ Welcome to the botlab wiki!
 ## Milestones:
 
 * Command line interface for virtual environment management
-  * creation of the environment
-  * dependency installation
-  * source folder creation
-  * simple template creation
+  * Creation of the environment
+  * Dependency installation
+  * Source folder creation
+  * Simple template creation
 
 * Design project layout
   * Config files
@@ -27,9 +27,18 @@ Welcome to the botlab wiki!
   * Interface to interact with developers(CRUD)
 
 * Timezone/Language/Location retreival(developers => Worldwide, customer decides in particular)
+  * Timezone/location are optional
+  * Multilanguage is required(the choice of languages is up to customer)
 
 * Analytics/CRM
+  * Sales Funnel
+  * A/B test(?)
+  * Active users
+  * Activity of users in time scale
 
 * Logging
+  * Log(id, title, value, timestamp)
 
 * Payments
+  * By url(in browser)
+  * By card(in bot; negotiations with banks)
